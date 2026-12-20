@@ -21,6 +21,7 @@ Intelbras (MHDX 1108, base Dahua) **dentro da rede local**.
 | `android/` | App Android TV (Kotlin + Media3/ExoPlayer, RTSP nativo) |
 | `webos/`   | App LG webOS (HTML/JS: RTSP via WebSocket → fMP4 → Media Source Extensions) |
 | `scripts/` | `build_ipk.py`: empacota o app webOS em `.ipk` sem precisar do SDK da LG |
+| `tools/lg-devmode-renew/` | Renovação diária da sessão do Developer Mode da TV LG, feita por um tablet Android com root |
 
 ## Como funciona
 
